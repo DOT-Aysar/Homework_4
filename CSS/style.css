@@ -1,0 +1,102 @@
+.container {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  justify-content: space-around;
+}
+.container__left {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.container__left__title {
+  border-bottom: 1px solid rgb(236, 111, 65);
+  padding-bottom: 10px;
+}
+.container__left__paragraph {
+  font-size: 12px;
+  color: rgb(168, 167, 167);
+}
+.container__left__info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.container__left__location {
+  background-image: url("https://static1.howtogeekimages.com/wordpress/wp-content/uploads/2022/03/5-google-maps-desktop-current-location.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: auto;
+  height: 30vh;
+}
+.container__right {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.container__right__title {
+  border-bottom: 1px solid rgb(236, 111, 65);
+  padding-bottom: 10px;
+}
+.container__right__from {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 80%;
+}
+.container__right__from input {
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 15vw;
+}
+.container__right__from textarea {
+  padding: 10px;
+  padding-bottom: 50px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  resize: vertical;
+}
+.container__right__from button {
+  border-radius: 4px;
+  border: #f2f2f2;
+  font-size: 14px;
+  width: 70px;
+  height: 30px;
+  background-color: rgb(62, 62, 62);
+  color: rgb(236, 111, 65);
+}
+
+* {
+  font-family: "Open Sans", sans-serif;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #f2f2f2;
+  width: 100%;
+  height: 90vh;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(62, 62, 62);
+  width: 100%;
+  height: 10vh;
+  color: white;
+}
+
+/*# sourceMappingURL=style.css.map */
